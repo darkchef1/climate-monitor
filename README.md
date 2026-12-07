@@ -8,6 +8,8 @@ ESP32-DevBoard Wi-Fi room climate monitor and auto-switch with a DHT22 sensor, 0
 ### programing time :)))))
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/941992be-22e0-4d3f-b5ec-5afcb05f681e" />
 
+> Full code in the repo
+
 [Time lapse of the build](https://lapse.hackclub.com/timelapse/wXdsYFk6iOIj)
 
  ### Final build
