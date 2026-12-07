@@ -20,9 +20,13 @@ ESP32-DevBoard Wi-Fi room climate monitor and auto-switch with a DHT22 sensor, 0
 
 # Bill of Materials (BOM)
 1x ESP-32 DevBoard
+
 1x 0.96" I2C OLED
+
 1x DHT22 Sensor
+
 1x Touch module
+
 1x 5V Relay Module (not necessary)
  
 ## Pinout
