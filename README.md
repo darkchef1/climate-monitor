@@ -49,6 +49,17 @@ ESP32-DevBoard Wi-Fi room climate monitor and auto-switch with a DHT22 sensor, 0
 
  8. ENJOY!!!!!
 
+# PCB
+**I also designed a PCB for the monitor.**
+- For the design i used Kicad 9.0
+
+## Schematics
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/9268b909-fbd9-4b7a-b2db-7e8363fabeae" />
+
+## PCB design
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/aa87a51f-6d73-42f4-a639-757986e09a3c" />
+
+
  
 
 
