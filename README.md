@@ -57,7 +57,7 @@ ESP32-DevBoard Wi-Fi room climate monitor and auto-switch with a DHT22 sensor, 0
 <img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/9268b909-fbd9-4b7a-b2db-7e8363fabeae" />
 
 ## PCB layout
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/aa87a51f-6d73-42f4-a639-757986e09a3c" />
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/47fe984c-8df4-4d24-a3c6-a6ce7e4d4427" />
 
 
  
