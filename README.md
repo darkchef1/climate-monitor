@@ -37,7 +37,7 @@ ESP32-DevBoard Wi-Fi room climate monitor and auto-switch with a DHT22 sensor, 0
  1. Open ArduinoIDE, Connect your ESP32 to your computer and select it
  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/10ccbd36-718f-411d-b6dd-24ce14f249e9" />
  
- 2. [Paste the code](https://github.com/darkchef1/climate-monitor/blob/231612e350d936f0dbf2202635dce8b7263c2c53/Code) (Don't forget to fill the SSID and Password Fields with your info)
+ 2. [Paste the code](https://github.com/darkchef1/climate-monitor/blob/231612e350d936f0dbf2202635dce8b7263c2c53/Code.cpp) (Don't forget to fill the SSID and Password Fields with your info)
  <img width="500" height="30" alt="image" src="https://github.com/user-attachments/assets/b7e28d57-dc8a-4239-9eec-e8baf512577e" />
 
  3. Verify and upload
