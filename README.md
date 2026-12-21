@@ -18,7 +18,7 @@ ESP32-DevBoard Wi-Fi room climate monitor and auto-switch with a DHT22 sensor, 0
  ### Web app
  <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5d8e5b9c-8fe6-420b-a4f8-c22b5eff842a" />
 
-# Bill of Materials (BOM)
+# (Bill of Materials (BOM))[https://github.com/darkchef1/climate-monitor/blob/main/ClimateBOM.csv]
 | Item | Reference | Qty | Value | Description | Package / Footprint | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | U1 | 1 | ESP32 DevBoard | ESP32 Wi-Fi + BLE microcontroller development board | Module / DevKit (2.54mm pitch headers) | 3.3V logic |
